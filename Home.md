@@ -1,6 +1,6 @@
 # Welcome to the nfhw wiki!
 
-the goal of this project is to create FPGA-based netflow capture device.
+the goal of this project is to create FPGA-based netflow capture device (aka "exporter" in netflow terms).
 
 ## TODO
 
