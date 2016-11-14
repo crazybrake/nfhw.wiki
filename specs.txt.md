@@ -14,4 +14,6 @@ Most terms are taken from [rfc3954](http://www.ietf.org/rfc/rfc3954.txt).
 2. Operating system: Linux Debian
 3. Ethernet interfaces: 2 x 1 Gigabit ethernet with optional passthrough mode
 4. Time sync: ntp
-5. Hardware: see http://metrotek.spb.ru/ethond.html
+5. Command line interface (serial console and ssh)
+5. Hardware: see http://metrotek.spb.ru/ethond.html (sorry, russian version only)
+
