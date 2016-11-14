@@ -1,0 +1,16 @@
+# NFHW specifications
+
+## Terminology
+
+Most terms are taken from [rfc3954](http://www.ietf.org/rfc/rfc3954.txt).
+
+1. Capturer aka Exporter: a device (for example, a router) with the NetFlow services enabled, i.e. the NFHW device itself. The Exporter monitors packets entering an ethernet interfaces and creates Flows from these packets.  The information from these Flows is exported in the form of Flow Records to the NetFlow Collector.
+2. The NetFlow Collector receives Flow Records from one or more Exporters.  It processes the received Export Packet(s); that is, it parses and stores the Flow Record information.  Flow Records can be optionally aggregated before being stored on the hard disk. (rfc3954, section 2)
+3. Template Record: a Template Record defines the structure and interpretation of fields in a Flow Data Record.
+
+
+## System specs
+
+1. Netflow version: v9, with template support
+2. Operating system: linux debian
+3. 
